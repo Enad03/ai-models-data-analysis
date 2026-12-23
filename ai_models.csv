@@ -1,0 +1,9 @@
+Model,Company,Accuracy,Latency,Cost
+Model_A,Google,92,120,0.02
+Model_B,OpenAI,95,150,0.04
+Model_C,Google,88,100,0.01
+Model_D,Meta,,90,0.01
+Model_E,OpenAI,97,180,0.05
+Model_F,Meta,85,80,0.01
+Model_A,Google,92,120,0.02
+Model_G,Google,91,110,0.03 
